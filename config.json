@@ -109,7 +109,7 @@
       "enabled": true,
       "x": 50,
       "y": 50,
-      "layout": "sorted",
+      "layout": "editorial-pro",
       "highlightsEnabled": true,
       "highlightsCount": 6,
       "galleryDisplay": "manual",
